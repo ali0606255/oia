@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادات أويا الطبية | قسم الطب النفسي</title>
+<meta name="description" content="عيادات أويا الطبية – قسم الطب النفسي. رعاية نفسية سرية وإنسانية، حضورياً وعن بُعد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Amiri:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><img src="assets/logo-oia.png" alt=""><p>خذ نفساً…</p></div>
+<div class="grain"></div>
+
+<header id="nav">
+  <a href="#top" class="brand"><img src="assets/logo-oia.png" alt="عيادات أويا الطبية"></a>
+  <nav id="menu">
+    <a href="#about">عن العيادة</a><a href="#services">الخدمات</a><a href="#doctors">الأطباء</a><a href="#assess">التقييم الذاتي</a><a href="#faq">الأسئلة</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="themeBtn" class="icon-btn" aria-label="الوضع الليلي">☾</button>
+    <button id="accountBtn" class="btn ghost sm">دخول</button>
+    <button class="btn sm" data-book>احجز</button>
+    <button id="burger" class="icon-btn" aria-label="القائمة">≡</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="mesh"></div>
+  <div class="orb-wrap">
+    <button id="orb" aria-label="اضغط مطوّلاً لتمرين التنفس"><span id="orbText">اضغط مطوّلاً<br>وتنفّس معنا</span></button>
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow">عيادات أويا الطبية · قسم الطب النفسي</p>
+    <h1 class="reveal">لست وحدك.<br><em>ولست مضطراً أن تكون بخير طوال الوقت.</em></h1>
+    <p class="lead reveal">مساحة آمنة وسرية، فيها أطباء يسمعونك قبل أن يشخّصوك. حضورياً أو عن بُعد، نمشي معك خطوة بخطوة.</p>
+    <div class="cta reveal"><button class="btn lg magnetic" data-book>احجز جلستك الأولى</button><a href="#about" class="btn ghost lg">تعرّف علينا</a></div>
+    <ul class="trust reveal"><li>🔒 سرية تامة</li><li>🎥 حضوري وعن بُعد</li><li>🕊️ استشارة تمهيدية مجانية</li></ul>
+  </div>
+</section>
+
+<section class="mood" id="mood">
+  <h2 class="reveal">كيف تشعر اليوم؟</h2>
+  <p class="muted reveal">اختر أقرب شعور لك، بلا أحكام.</p>
+  <div class="mood-row" id="moodRow"></div>
+  <div class="mood-result" id="moodResult" hidden></div>
+</section>
+
+<section class="fog" id="journey">
+  <div class="fog-sticky">
+    <div class="fog-bg" id="fogBg"></div>
+    <div class="fog-steps">
+      <div class="fstep"><span>01</span><h3>نسمعك</h3><p>جلسة تقييم هادئة نفهم فيها قصتك، دون استعجال ودون أحكام.</p></div>
+      <div class="fstep"><span>02</span><h3>نفهمك</h3><p>تشخيص مبني على العلم، وخطة علاجية واضحة تشارك أنت في صنعها.</p></div>
+      <div class="fstep"><span>03</span><h3>نرافقك</h3><p>جلسات ومتابعة مستمرة حتى تستعيد توازنك. لست وحدك في الطريق.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-grid">
+    <div>
+      <p class="eyebrow">عن العيادة</p>
+      <h2 class="reveal">رعاية نفسية بمعايير عالمية، بلغتنا وثقافتنا.</h2>
+      <p class="reveal">تأسس قسم الطب النفسي في عيادات أويا الطبية على قناعة بسيطة: طلب المساعدة النفسية شجاعة، لا ضعف. نعمل لكسر الوصمة، ونقدم رعاية تجمع بين الطب النفسي الحديث والعلاج النفسي المبني على الدليل، في مكان صُمّم ليشعرك بالأمان من لحظة دخولك.</p>
+      <div class="values">
+        <div><b>الإنسانية</b><span>نراك إنساناً قبل أن نراك حالة.</span></div>
+        <div><b>السرية</b><span>كل ما تقوله يبقى بيننا.</span></div>
+        <div><b>العلم</b><span>علاجات مثبتة بالدليل العلمي.</span></div>
+        <div><b>الاحتواء</b><span>نمشي معك بالسرعة التي تناسبك.</span></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b data-count="12000">0</b><span>جلسة علاجية</span></div>
+      <div><b data-count="8">0</b><span>أطباء وأخصائيين</span></div>
+      <div><b data-count="96">0</b><span>% رضا المراجعين</span></div>
+      <div><b data-count="4">0</b><span>لغات</span></div>
+      <small>أرقام توضيحية</small>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <p class="eyebrow">الخدمات</p>
+  <h2 class="reveal">بماذا نساعدك؟</h2>
+  <div class="bento" id="bento"></div>
+</section>
+
+<section id="doctors">
+  <p class="eyebrow">فريقنا</p>
+  <h2 class="reveal">أطباء يسمعونك.</h2>
+  <div class="filters" id="docFilters"></div>
+  <div class="doc-track" id="docTrack"></div>
+</section>
+
+<section id="assess" class="assess">
+  <p class="eyebrow">التقييم الذاتي</p>
+  <h2 class="reveal">خطوة أولى لفهم نفسك.</h2>
+  <p class="muted">أدوات فحص أولية معتمدة عالمياً. ليست تشخيصاً.</p>
+  <div class="assess-cards">
+    <button class="acard" data-test="phq9"><b>PHQ-9</b><span>مقياس الاكتئاب · 9 أسئلة · دقيقتان</span></button>
+    <button class="acard" data-test="gad7"><b>GAD-7</b><span>مقياس القلق · 7 أسئلة · دقيقة ونصف</span></button>
+  </div>
+</section>
+
+<section class="stories">
+  <p class="eyebrow">قصص التعافي</p>
+  <div class="story-row" id="stories"></div>
+</section>
+
+<section class="privacy">
+  <div class="lock">🔐</div>
+  <h2 class="reveal">سريتك أولويتنا.</h2>
+  <p>ملفاتك مشفرة، وجلساتك لا يطّلع عليها إلا طبيبك. لا نشارك أي معلومة مع أي جهة دون موافقتك الصريحة، إلا ما يفرضه النظام لحمايتك.</p>
+</section>
+
+<section id="faq">
+  <p class="eyebrow">الأسئلة الشائعة</p>
+  <h2 class="reveal">أسئلة تدور في بالك.</h2>
+  <div class="faq" id="faqList"></div>
+</section>
+
+<section class="final">
+  <h2 class="reveal">الخطوة الأولى هي الأصعب.<br><em>ونحن هنا لنجعلها أسهل.</em></h2>
+  <button class="btn lg magnetic" data-book>احجز موعدك الآن</button>
+</section>
+</main>
+
+<footer>
+  <div class="giant">أويا</div>
+  <div class="foot-grid">
+    <div><img src="assets/logo-oia.png" alt="" class="flogo"><p class="muted">قسم الطب النفسي</p></div>
+    <div><b>ساعات العمل</b><p>السبت – الخميس<br>10 صباحاً – 10 مساءً<br>الجمعة: إجازة</p></div>
+    <div><b>تواصل</b><p dir="ltr">920000000<br>care@oia-clinics.example</p></div>
+    <div><button id="motionBtn" class="btn ghost sm">إيقاف الحركة</button></div>
+  </div>
+  <p class="disclaimer">جميع أسماء الأطباء والبيانات والأرقام في هذا الموقع وهمية لأغراض العرض.</p>
+</footer>
+
+<button id="sos" class="sos">تحتاج مساعدة الآن؟</button>
+<a class="wa" href="#" aria-label="واتساب" onclick="toast('هذا رقم واتساب تجريبي');return false">💬</a>
+
+<dialog id="modal"><button class="close" aria-label="إغلاق">✕</button><div id="modalBody"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
